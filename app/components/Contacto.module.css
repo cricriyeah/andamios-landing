@@ -1,0 +1,115 @@
+.section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background: #18181b;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.title {
+    color: #fff;
+}
+
+.subtitle {
+    margin-top: 16px;
+    color: #a1a1aa;
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+}
+
+.cardsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card {
+    padding: 28px 20px;
+    background: #27272a;
+    border-radius: 8px;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.card:hover {
+    background: #2d2d30;
+}
+
+.cardIcon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(249, 115, 22, 0.1);
+    color: #fb923c;
+    border-radius: 8px;
+}
+
+.cardTitle {
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.cardInfo {
+    color: #a1a1aa;
+    font-size: 14px;
+}
+
+.cardLink {
+    color: #a1a1aa;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s;
+    word-break: break-all;
+}
+
+.cardLink:hover {
+    color: #fb923c;
+}
+
+.social {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.socialLabel {
+    font-size: 13px;
+    color: #71717a;
+    margin-bottom: 16px;
+}
+
+.socialIcons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.socialLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: #27272a;
+    color: #a1a1aa;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.socialLink:hover {
+    background: #f97316;
+    color: #fff;
+}

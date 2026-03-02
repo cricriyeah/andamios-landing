@@ -1,0 +1,127 @@
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    background: #f97316;
+    transition: all 0.3s ease;
+    padding: 12px 0;
+}
+
+.navScrolled {
+    background: #ea580c;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+}
+
+.logo {
+    text-decoration: none;
+}
+
+.logoImg {
+    object-fit: contain;
+    filter: invert(1);
+}
+
+.desktopLinks {
+    display: none;
+    align-items: center;
+    gap: 28px;
+}
+
+@media (min-width: 768px) {
+    .desktopLinks {
+        display: flex;
+    }
+
+    .mobileToggle {
+        display: none;
+    }
+}
+
+.navLink {
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.navLink:hover {
+    color: #fff;
+}
+
+.ctaBtn {
+    padding: 8px 20px;
+    background: #fff;
+    color: #f97316;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: opacity 0.2s;
+}
+
+.ctaBtn:hover {
+    opacity: 0.9;
+}
+
+.mobileToggle {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .mobileToggle {
+        display: none;
+    }
+}
+
+.mobileMenu {
+    background: #ea580c;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    animation: slideDown 0.3s ease-out both;
+}
+
+@media (min-width: 768px) {
+    .mobileMenu {
+        display: none;
+    }
+}
+
+.mobileMenuInner {
+    display: flex;
+    flex-direction: column;
+    padding: 16px 24px;
+    gap: 12px;
+}
+
+.mobileLink {
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 8px 0;
+}
+
+.mobileCta {
+    display: block;
+    text-align: center;
+    padding: 10px 20px;
+    background: #fff;
+    color: #f97316;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 4px;
+}
